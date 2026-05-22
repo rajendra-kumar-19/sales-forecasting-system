@@ -1,7 +1,5 @@
 # 📈 AI-Powered Sales Forecasting System
 
-![Dashboard Preview](./assets/dashboard-preview.png)
-
 An advanced AI-powered Sales Forecasting Dashboard built using **React, TypeScript, Express.js, and Google Gemini AI**.
 
 The system analyzes historical sales data, predicts future trends, visualizes forecasting metrics, and generates intelligent business recommendations using AI-powered analytics.
@@ -11,8 +9,6 @@ The system analyzes historical sales data, predicts future trends, visualizes fo
 # 🚀 Live Dashboard Preview
 
 ## 📊 Main Forecasting Dashboard
-
-![Main Dashboard](./screenshots/dashboard-main.png)
 
 Features shown:
 
@@ -27,8 +23,6 @@ Features shown:
 
 ## 📉 Forecast Evaluation & AI Analysis
 
-![Forecast Metrics](./screenshots/dashboard-metrics.png)
-
 Includes:
 
 * MAE, RMSE, MAPE metrics
@@ -39,8 +33,6 @@ Includes:
 ---
 
 ## 🎯 Seasonal & Event Modifiers
-
-![Seasonality Controls](./screenshots/dashboard-seasonality.png)
 
 Supports:
 
