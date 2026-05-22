@@ -1,0 +1,6 @@
+{
+  "name": "Sales Forecasting System",
+  "description": "An interactive time series forecasting system modeled after Prophet. Perform linear/logistic trend decomposition, adjust weekly/yearly seasonality, map promotional events, and generate Gemini CFO playbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
