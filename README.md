@@ -110,7 +110,7 @@ sales-forecasting-system/
 ## Clone Repository
 
 ```bash id="2kn73y"
-git clone https://github.com/YOUR_USERNAME/sales-forecasting-system.git
+git clone https://github.com/rajendra-kumar-19/sales-forecasting-system.git
 cd sales-forecasting-system
 ```
 
